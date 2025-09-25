@@ -1,0 +1,18 @@
+{
+    "label": "Run Java with Input/Output",
+    "type": "shell",
+    "command": "cmd.exe",
+    "args": [
+        "/c",
+        "javac Solution.java && java Solution < input.txt > output.txt"
+    ],
+    "group": {
+        "kind": "build",
+        "isDefault": true
+    },
+    "problemMatcher": [],
+    "presentation": {
+        "reveal": "silent",
+        "panel": "shared"
+    }
+}
